@@ -1,3 +1,7 @@
+<p align="center">
+  <a href="https://contact-center-ops.streamlit.app" target="_blank"><img src="https://img.shields.io/badge/Canl%C4%B1_Demo-Streamlit_Panelini_A%C3%A7-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" alt="Canlı Demo"></a>
+</p>
+
 <div align="center">
 
 <img src="reports/figures/readme_header_banner.png" alt="Çağrı Merkezi Operasyon ve QA Zekâsı Başlık Görseli" width="100%" />
@@ -25,7 +29,7 @@
 <a href="https://www.linkedin.com/in/YOUR-LINKEDIN-HANDLE">
 <img src="https://img.shields.io/badge/LinkedIn-Murat%20Ye%C5%9Filyurt-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
 </a>
-<a href="#i%CC%87nteraktif-streamlit-komuta-merkezi">
+<a href="https://contact-center-ops.streamlit.app">
 <img src="https://img.shields.io/badge/Canl%C4%B1%20Panel-Streamlit%20Komuta%20Merkezi-C10C79?style=for-the-badge&logo=streamlit&logoColor=white" alt="Dashboard" />
 </a>
 <a href="reports/executive_presentation.pdf">

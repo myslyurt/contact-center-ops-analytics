@@ -7,6 +7,10 @@
   <a href="README.tr.md"><img src="https://img.shields.io/badge/Dil-T%C3%BCrk%C3%A7e-C10C79?style=for-the-badge" alt="Türkçe"></a>
 </p>
 
+<p align="center">
+  <a href="https://contact-center-ops.streamlit.app" target="_blank"><img src="https://img.shields.io/badge/Live_Demo-Open_Streamlit_App-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" alt="Live Demo"></a>
+</p>
+
 <h1 align="center">Contact Center Operations Analytics</h1>
 
 <p align="center">
@@ -15,7 +19,7 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/Python-3.11+-5B1A78?style=flat-square&logo=python&logoColor=white" alt="Python">
-  <img src="https://img.shields.io/badge/Streamlit-Command_Center-C10C79?style=flat-square&logo=streamlit&logoColor=white" alt="Streamlit">
+  <a href="https://contact-center-ops.streamlit.app" target="_blank"><img src="https://img.shields.io/badge/Streamlit-Command_Center-C10C79?style=flat-square&logo=streamlit&logoColor=white" alt="Streamlit"></a>
   <img src="https://img.shields.io/badge/Six_Sigma-DMAIC_2.56%CF%83_%E2%86%92_2.70%CF%83-00A878?style=flat-square" alt="Six Sigma">
   <img src="https://img.shields.io/badge/AI_QA_Lift-2.75x_(~2%2C500_hrs%2Fmo)-2D0B42?style=flat-square" alt="AI QA Lift">
   <a href="reports/presentations/pdf/en/executive_presentation.pdf"><img src="https://img.shields.io/badge/Executive_Deck_EN-PDF_(26_Slides)-C10C79?style=flat-square&logo=adobeacrobatreader&logoColor=white" alt="English PDF"></a>
