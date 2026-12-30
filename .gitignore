@@ -1,0 +1,26 @@
+# --- Ham ve Üçüncü Taraf Veriler (GitHub'a Yüklenmez) ---
+data/raw/*.csv
+data/raw/*.xlsx
+data/raw/*.parquet
+*.csv
+
+# --- Düzenlenebilir Sunum Dosyaları (Sadece PDF Paylaşılır) ---
+*.pptx
+reports/presentations/pptx/
+
+# --- Python & Jupyter ---
+__pycache__/
+*.py[cod]
+*.egg-info/
+.ipynb_checkpoints/
+.venv/
+venv/
+env/
+
+# --- Gizli Anahtarlar & Ortam Değişkenleri ---
+.env
+.streamlit/secrets.toml
+
+# --- macOS / VS Code ---
+.DS_Store
+.vscode/

@@ -1,0 +1,27 @@
+All Rights Reserved
+
+Copyright (c) 2026 Murat Yeşilyurt
+Repository: https://github.com/myslyurt/contact-center-ops-analytics
+LinkedIn:   https://www.linkedin.com/in/yesilyurt-murat
+
+1. Original Work
+All original code, notebooks, Streamlit dashboard files, analytical methodologies,
+generated figures, documentation (README files), and executive presentation decks
+in this repository are the intellectual property of Murat Yeşilyurt.
+
+Viewing this repository for portfolio review, learning, or hiring evaluation is
+explicitly permitted. However, copying, redistributing, modifying, publishing, or
+using any portion of this work for commercial or personal-portfolio purposes without
+prior written permission from the author is strictly prohibited.
+
+2. Third-Party Data Notice
+This repository does NOT claim copyright over, nor redistribute, any third-party
+raw datasets. All underlying datasets remain the property of their respective owners
+and are referenced solely via public source links:
+- E-Commerce Customer Support Data (85,907 x 20):
+  https://www.kaggle.com/datasets/akashbommidi/customer-support-data
+- 2026 Contact Center KPI Planning Bands (54 x 6 Lookup Reference):
+  https://callforce.global/tools/call-center-kpi-benchmarks/
+
+For permissions or inquiries, contact Murat Yeşilyurt via LinkedIn:
+https://www.linkedin.com/in/yesilyurt-murat
