@@ -89,6 +89,46 @@ $$\text{Reclaimed QA Hours/Mo} = \frac{(47{,}250 - 17{,}180) \times 5\text{ min}
 
 ---
 
+## Visual Story: Key Questions, Evidence & Business Impact
+
+### 1. Where Do We Stand Against 2026 Global Standards?
+- **Answer:** Overall CSAT (**82.46%**) sits above the 80% floor, yet trails the 88% anchor by 5.5 pts—driven by a **15-minute SLA gap (65.68%, 9.3 pts below floor)**.
+- **Impact:** Establishes immediate operational priority around response speed and queue balance rather than broad, unfocused initiatives.
+
+<p align="center"><img src="reports/figures/chart_08_benchmark_gap.png" alt="2026 Global Benchmark Gap" width="90%"></p>
+
+### 2. Is Speed Alone Enough—and Which Shift Carries the Peak Load?
+- **Answer:** Answering within 5 minutes delivers **88–89.5% CSAT**, while waiting >15 minutes drops satisfaction to **76.1%**. Yet unresolved closures collapse CSAT to **21.9%**. Meanwhile, **48.2% of volume (41,426 tickets)** peaks in the **Morning Shift** (`81.13%` CSAT).
+- **Impact:** Shifts policy from chasing raw handle speed to protecting **resolution quality + morning WFM coverage**.
+
+<p align="center"><img src="reports/figures/chart_14_sla_fcr_shift_en.png" alt="15-Minute SLA Cliff and Morning Shift Pressure" width="90%"></p>
+
+### 3. Which Channel and Which 4 Issues Drive Over Half of All Complaints?
+- **Answer:** Just **4 of 57 sub-categories (7.0%) generate 56.1% of all DSAT** (*Reverse Pickup 28.4%, Delayed 11.7%, Order Status 8.5%, Installation 7.5%*). **Email** is the weakest channel at **2.23σ (231,558 DPMO)**.
+- **Impact:** Applies the Six Sigma 80/20 rule—concentrating playbooks, fast-tracks, and email callbacks where defects cluster.
+
+<p align="center"><img src="reports/figures/chart_10_pareto_channel.png" alt="Channel Six Sigma and Top-4 Pareto" width="90%"></p>
+
+### 4. What Do We Gain by Replacing Random Audits with AI-Ranked QA?
+- **Answer:** At the **Top 20% audit budget (~17,180 audits/mo)**, AI risk-ranking captures **55.01% of all DSATs**—matching **~47,250** random audits (**2.75× lift**).
+- **Impact:** Reclaims **~30,000 unnecessary audits (~2,500 QA hours/mo)** to redirect toward calibration, coaching, and Elite Floor Star mentoring.
+
+<p align="center"><img src="reports/figures/chart_04_ml_qa_lift.png" alt="AI-Ranked QA Lift Curve" width="90%"></p>
+
+### 5. Is Ranking Teams by Raw CSAT Actually Fair?
+- **Answer:** No. Once adjusted for queue difficulty (**Fair Delta**), `Abigail Suzuki` jumps from **#19 → #2 (+2.39 pts)** and `Layla Taniguchi` from **#16 → #4 (+2.02 pts)**, while 4 teams show true coaching priority (`Oliver Nguyen -16.03`).
+- **Impact:** Protects morale on complex queues and directs coaching budget where it genuinely matters.
+
+<p align="center"><img src="reports/figures/chart_05_fair_delta.png" alt="Fair Delta Team Lead Scorecard" width="85%"></p>
+
+### 6. When Combined, Where Does the Entire Operation Go in 90 Days?
+- **Answer:** Sequential, zero-double-counting execution lifts CSAT from **82.46% → 85.73% (+3.27 pts)** and Six Sigma from **2.55σ → 2.70σ** (`-2,812 DSATs/mo` max; **1,202–1,788/mo** at realistic 50–75% compliance).
+- **Impact:** Proves what Contact Center Operations controls directly—and why the final **+2.27 pts to 88%** require Q2 Logistics & Product partnership (`72.6%` external defects).
+
+<p align="center"><img src="reports/figures/chart_07_whatif_bridge.png" alt="90-Day Recovery Bridge" width="90%"></p>
+
+---
+
 ## Core Operational & Leadership Findings
 
 1. **The 15-Minute Cliff & Morning Shift Load:** Answering within 5 minutes yields **88–89.5% CSAT**; past 15 minutes drops to **76.1%**, and past 24 hours collapses to **59.9%**. Meanwhile, **48.2% of total volume (41,426 tickets)** peaks in the **Morning Shift** (lowest CSAT at **81.13%**).
