@@ -89,11 +89,17 @@ BASE_DIR = Path(__file__).resolve().parent.parent if Path(__file__).resolve().pa
 OPS_MODEL_PATH = BASE_DIR / "models" / "lgbm_operational_presurvey.joblib"
 NLP_MODEL_PATH = BASE_DIR / "models" / "lgbm_qa_triage_nlp.joblib"
 
+def _safe_load_model(path: Path):
+    if not path.exists():
+        return None
+    try:
+        return joblib.load(path)
+    except Exception:
+        return None
+
 @st.cache_resource
 def load_optional_models():
-    ops_m = joblib.load(OPS_MODEL_PATH) if OPS_MODEL_PATH.exists() else None
-    nlp_m = joblib.load(NLP_MODEL_PATH) if NLP_MODEL_PATH.exists() else None
-    return ops_m, nlp_m
+    return _safe_load_model(OPS_MODEL_PATH), _safe_load_model(NLP_MODEL_PATH)
 
 ops_model, nlp_model = load_optional_models()
 
